@@ -9,13 +9,14 @@ FROM `bigquery-public-data.thelook_ecommerce.products`
 LIMIT 20;
 
 
--- 2. Identifikasi Produk Premium
+-- 2. Identifikasi Produk Premium dengan Harga > 100
 SELECT
   name,
   category,
   brand,
   retail_price
 FROM `bigquery-public-data.thelook_ecommerce.products`
+WHERE retail_price > 100
 ORDER BY retail_price DESC;
 
 
